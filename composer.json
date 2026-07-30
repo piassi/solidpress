@@ -16,7 +16,7 @@
 		}
 	},
 	"require-dev": {
-		"wp-coding-standards/wpcs": "^2.3",
+		"wp-coding-standards/wpcs": "^2.3 || ^3.0",
 		"paulthewalton/acf-stubs": "^5.8"
 	}
 }
